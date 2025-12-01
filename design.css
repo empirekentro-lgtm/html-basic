@@ -1,0 +1,129 @@
+.site-header {
+  padding: 20px 0;
+  background: transparent;
+  width: 40px;
+  text-align: center;
+}
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center; /* vertical */
+  min-height: 100vh;
+  background-color:gold /* full viewport height */
+}
+
+/* .container{
+    width: 92px;
+    max-width: var(--container-width);
+    margin: 0 auto;
+} */
+
+/*   */
+
+.header-inner {
+  display: grid;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap);
+}
+
+.brand {
+  font-weight: 800px;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+}
+
+.nav {
+  color: black;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 700;
+  font-style: 0.95rem;
+  display: flex;
+  gap: 40px;
+}
+
+.nav a:hover {
+  color: var(--text);
+}
+
+.hero {
+  padding: 48px 0 32px;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-copy h1 {
+  margin: 0 0 12px 0;
+  font-size: 3.1rem;
+  line-height: 0.95;
+  letter-spacing: -1px;
+}
+.hero-copy h1 span {
+  font-weight: 800;
+}
+.lead {
+  margin: 0 0 20px 0;
+  color: var(--muted);
+  font-size: 1.06rem;
+  max-width: 46ch;
+}
+.btn-primary {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  background-color: rgb(216, 103, 11);
+  padding: 14px 26px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 6px 18px;
+}
+.btn-primary:hover {
+  transform: rotateY("-2px");
+}
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-image img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: rgb(163, 132, 132);
+  display: flex;
+}
+.gallery {
+  padding: 28px 0 80px;
+}
+.gallery-grid {
+  /* display: grid; */
+  /* grid-template-columns: repeat(3 1fr); */
+  /* grid-template-rows: repeat(3 1fr); */
+  /* gap: 20px; */
+  /* align-items: start; */
+
+  display: flex;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
